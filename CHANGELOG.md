@@ -3,6 +3,28 @@
 All notable changes to this project are recorded here.
 Format follows [Keep a Changelog](https://keepachangelog.com/).
 
+## [1.1.0] - 2026-12-09
+
+### Changed
+- Replaced `app/index.html` with the supplied
+  `sigmahelix_helix_matrix_offline_personal_life_career_os.html` v1.1.0 frontend:
+  SigmaHelix × Helix-Matrix offline personal life and career OS, prayer-anchored Today,
+  Income & Outreach, Projects (20), Learning (DE/Ops), Audit & Backup, and optional
+  Ollama / Live Gemini / n8n connections.
+- Bumped `VERSION`, README version, and `server_version` to `1.1.0` / `HelixMatrix/1.1`.
+- Corrected security and status documentation: basic mode is offline, but explicitly
+  configured cloud/local-network connections can send context; Live Gemini can retain a
+  user-supplied API key in browser `localStorage`; web search is optional.
+- Updated feature, testing, repo-map, and current-status docs for the replacement UI.
+
+### Archived
+- `docs/archive/app-index-v1.0.0.html` — byte-for-byte copy of the previous `app/index.html`
+  (SHA-256 `f3204a0185cd4c67eb2279d289fa3cdfb82505947f834f757ec547066f035ca9`);
+  retained, not deleted. Source SHA-256 for applied v1.1.0 HTML:
+  `a2644e39f9b61804ad67ef5abc5887a4811038ba429cda1e5af035266649486e`.
+- Source file `sigmahelix_helix_matrix_offline_personal_life_career_os.html` was moved to
+  `app/index.html`; its content was preserved.
+
 ## [1.0.0] - 2026-11-26
 
 ### Added

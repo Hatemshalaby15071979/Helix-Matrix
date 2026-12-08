@@ -117,7 +117,7 @@ def inside(root: Path, target: Path) -> bool:
 
 
 class CockpitHandler(BaseHTTPRequestHandler):
-    server_version = "HelixMatrix/1.0"
+    server_version = "HelixMatrix/1.1"
 
     def log_message(self, fmt: str, *args) -> None:
         try:
