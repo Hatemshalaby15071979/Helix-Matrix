@@ -168,3 +168,45 @@ Sensitive / network planned: `git push origin main` after local verification; no
 no secrets, no history rewrite, no delete; commit only this task's files. Baseline
 `./scripts/verify.sh` on `156bc59` passed 28 tests + compile + JS + JSON + root-doc +
 version checks. Planned version `1.1.0` unless version policy checks require otherwise.
+
+## 2026-12-09 00:02 EET — Seaglass Alpha Free
+STATUS: PHASE-END (P4 frontend replacement committed + pushed; session may continue)
+
+Task: replace `app/index.html`, archive previous UI, apply supplied v1.1.0 HTML, bump
+version, correct docs/security, verify, commit, push.
+
+Touched: `app/index.html`; `docs/archive/app-index-v1.0.0.html` (new archive; old content
+retained); source root `sigmahelix_helix_matrix_offline_personal_life_career_os.html`
+(moved into `app/index.html`, content SHA-256
+`a2644e39f9b61804ad67ef5abc5887a4811038ba429cda1e5af035266649486e`); `VERSION` →
+`1.1.0`; `server/os_server.py` `server_version` → `HelixMatrix/1.1`; `README.md`;
+`CHANGELOG.md`; `SECURITY.md`; `AGENTS.md`. Pre-existing scan found no other dirty
+paths; nothing unrelated staged or committed. Root workspace `agents.md` checkpoint
+updated separately. No secrets. No force push/history rewrite/delete.
+
+Why: owner instruction 2026-12-08/09; current server serves `app/index.html`; reversible
+archive; keep docs truthful. **Conflict reported:** supplied UI has optional browser-stored
+Gemini key + external Gemini/Ollama/n8n connections; canonical C24 says secrets never in
+client code and house copy said no external calls. Owner instruction applies supplied file
+verbatim; source was not silently rewritten; docs corrected; no secret value entered or
+committed. Basic mode remains offline.
+
+Verification: `./scripts/verify.sh` → 28 passed + byte-compile + client JS + JSON +
+root-doc + version `1.1` from `1.1.0`, ALL CHECKS PASSED; `python3 -m pytest tests/ -q`
+→ 28 passed; `node --check /tmp/opencode/helix-matrix-inline.js` extracted from applied
+inline `<script>` → syntax OK; `git diff --check` → clean. Server smoke `GET /` on
+127.0.0.1 port 8877 → HTTP 200, 112202 bytes, byte match `app/index.html`, new title,
+old title absent. Chromium headless rendered DOM → repo-grid N=20; prayer N=5; initial
+questions N=5; Studio N=8; Chromium exit 0; Snap stderr mount warnings are environmental
+and did not block rendering. Old SHA-256 `f3204a0185cd4c67eb2279d289fa3cdfb82505947f834f757ec547066f035ca9`;
+archive match; applied SHA-256 `a2644e39f9b61804ad67ef5abc5887a4811038ba429cda1e5af035266649486e`.
+Pushed plain `git push origin main`: `156bc59..cba78c4 main → main`. Initial commit
+`cba78c4c2aaeb4424d6f8f0529a8bf692aa2d41d`. Hosted CI on this commit **not checked**
+(`gh` auth/API unavailable); no CI-green claim. `git status --porcelain` after pushed P4
+clean; this ledger checkpoint itself is appended after P4 push and will be synced in P6
+or a final ledger commit.
+
+Left undone: P3 shared governance + README sweep; P5 Helix-CX verification; P6 readme-sync
+full repo remote/local matching; P7 final. Hosted CI not verified; no production claim.
+Sensitive: owner-authorised commit + plain push to `origin/main`; no force push, secrets,
+remote deletion, history rewrite, unrelated commits.
