@@ -210,3 +210,27 @@ Left undone: P3 shared governance + README sweep; P5 Helix-CX verification; P6 r
 full repo remote/local matching; P7 final. Hosted CI not verified; no production claim.
 Sensitive: owner-authorised commit + plain push to `origin/main`; no force push, secrets,
 remote deletion, history rewrite, unrelated commits.
+
+## [2026-12-09 00:46 EET] — Seaglass Alpha Free
+STATUS: CORRECTION + PHASE-END (P4 CI verified; README current status corrected)
+
+Task: Replace stale v1.1.0 `in progress` README status with verified local + hosted CI
+status; append correction; push. Correct earlier `hosted CI not checked` in appended P4
+history by appending, not rewriting.
+Touched: `README.md` `Current status`; `AGENTS.md`. No app/index change, no VERSION change,
+no archived version change, no unrelated repo content. Workspace `agents.md` P4/P7 records
+remain accurate; final root checkpoint will note latest README commit.
+Why: Hatem requires README actual status; P4 commits `cba78c4` + `7576e1e` CI checked.
+Verification before README-only change: `./scripts/verify.sh` ALL CHECKS PASSED; 28 passed
++ compile + JS + JSON + root-doc + version; `node --check`; server byte match; Chromium
+N=20 projects + N=5 prayers + N=5 questions + N=8 Studio. Hosted CI verified:
+- `cba78c4` run `48171946104` `feat(frontend): replace dashboard with Helix-Matrix v1.1.0`
+  `WORKFLOW_RUN_STATUS_COMPLETED` + `WORKFLOW_RUN_CONCLUSION_SUCCESS`.
+- `7576e1e` run `48172191542` `docs(agents): record Helix-Matrix v1.1.0 verification`
+  completed + success.
+- applied sha256 `a2644e39f9b61804ad67ef5abc5887a4811038ba429cda1e5af035266649486e`;
+  archived old sha256 `f3204a0185cd4c67eb2279d289fa3cdfb82505947f834f757ec547066f035ca9`.
+After README change rerun `./scripts/verify.sh`, `git diff --check`, remote matching;
+hosted CI for this README-only commit checked if obtained; result recorded in workspace.
+Left undone: full workspace P3/P6 canonical matching; production claims not made.
+Sensitive: plain `git push origin main`; no force push/reset/rebase rewrite/secrets/delete.

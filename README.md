@@ -82,12 +82,16 @@ labelled simulated, and nothing here pretends to be something it is not.
 
 ## Current status
 
-**v1.1.0 in progress on `main`; previous v1.0.0 frontend archived.**
-The supplied v1.1.0 interface has been applied; repo checks and inline-JS checks are run
-locally before commit. Local verification is recorded in `AGENTS.md`; hosted CI on the
-pushed commit is checked when available and is not claimed green in advance. The previous
-v1.0.0 page remains at `docs/archive/app-index-v1.0.0.html`; its historical v1.0.0
-shipped status does not describe v1.1.0.
+**v1.1.0 shipped on `main` 2026-12-09; previous v1.0.0 frontend archived.**
+The supplied v1.1.0 interface is applied. `./scripts/verify.sh` passes **28 tests**,
+byte-compile, client JS, JSON, root-document, version `1.1` / `1.1.0`, and `ALL CHECKS
+PASSED`; separate inline-JS syntax check passes; served bytes match source; Chromium
+rendered **N=20 projects + N=5 prayers + N=5 questions + N=8 Studio**. Hosted CI is green
+for `cba78c4` (CI `48171946104`) and `7576e1e` (CI `48172191542`); verification checked
+those pushed commits, not a production claim. Exact commands + outputs are recorded in
+`AGENTS.md`. The previous v1.0.0 page remains at `docs/archive/app-index-v1.0.0.html`;
+its historical v1.0.0 status does not describe v1.1.0. Current repo-level verification
+does not prove unrelated repos or production readiness.
 
 Personal data in `learning-records/` and browser `localStorage` stays local in offline
 mode. Optional cloud/local-network connections receive data only when explicitly
