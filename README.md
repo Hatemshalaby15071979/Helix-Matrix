@@ -5,20 +5,6 @@
 # Helix-Matrix
 
 
-<!-- badges:start -->
-
-[![CI](https://github.com/Hatemshalaby15071979/Helix-Matrix/actions/workflows/.github/workflows/ci.yml/badge.svg)](https://github.com/Hatemshalaby15071979/Helix-Matrix/actions)
-![licence](https://img.shields.io/badge/licence-MIT-blue)
-[![last commit](https://img.shields.io/github/last-commit/Hatemshalaby15071979/Helix-Matrix)](https://github.com/Hatemshalaby15071979/Helix-Matrix/commits/main)
-![status](https://img.shields.io/badge/ci-success-brightgreen?label=success%20(2026-12-09))
-
-*Measured 2026-12-10 — CI **success**; head `cc4109d` (2026-12-09); HTML.*
-
-<!-- No static test or coverage count is shown here: a frozen
-     number decays silently. Run the suite for a current figure;
-     the CI badge above is the live status. -->
-<!-- badges:end -->
-
 **Offline Personal Life & Career OS — Helix-Matrix's SigmaHelix control room.**
 
 Helix-Matrix is a local-first, loopback-only web application. Version 1.1.0 replaces the
@@ -36,6 +22,21 @@ connections are available only when you configure them.
 </div>
 
 ---
+
+
+<!-- badges:start -->
+
+[![CI](https://github.com/Hatemshalaby15071979/Helix-Matrix/actions/workflows/ci.yml/badge.svg)](https://github.com/Hatemshalaby15071979/Helix-Matrix/actions)
+![licence](https://img.shields.io/badge/licence-MIT-blue)
+[![last commit](https://img.shields.io/github/last-commit/Hatemshalaby15071979/Helix-Matrix)](https://github.com/Hatemshalaby15071979/Helix-Matrix/commits/main)
+![status](https://img.shields.io/badge/ci-success-brightgreen?label=success%20(2026-12-09))
+
+*Measured 2026-12-10 — CI **success**; head `cc4109d` (2026-12-09); HTML.*
+
+<!-- No static test or coverage count is shown here: a frozen
+     number decays silently. Run the suite for a current figure;
+     the CI badge above is the live status. -->
+<!-- badges:end -->
 
 ## What this is and why it's here
 
