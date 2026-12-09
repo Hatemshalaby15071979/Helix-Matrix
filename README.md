@@ -7,12 +7,12 @@
 
 <!-- badges:start -->
 
-[![CI](https://github.com/Hatemshalaby15071979/Helix-Matrix/actions/workflows/CI/badge.svg)](https://github.com/Hatemshalaby15071979/Helix-Matrix/actions)
+[![CI](https://github.com/Hatemshalaby15071979/Helix-Matrix/actions/workflows/.github/workflows/ci.yml/badge.svg)](https://github.com/Hatemshalaby15071979/Helix-Matrix/actions)
 ![licence](https://img.shields.io/badge/licence-MIT-blue)
 [![last commit](https://img.shields.io/github/last-commit/Hatemshalaby15071979/Helix-Matrix)](https://github.com/Hatemshalaby15071979/Helix-Matrix/commits/main)
-![status](https://img.shields.io/badge/ci-success-brightgreen?label=success%20(2026-12-08))
+![status](https://img.shields.io/badge/ci-success-brightgreen?label=success%20(2026-12-09))
 
-*Measured 2026-12-10 — CI **success**; head `a6273ed` (2026-12-08); HTML.*
+*Measured 2026-12-10 — CI **success**; head `cc4109d` (2026-12-09); HTML.*
 
 <!-- No static test or coverage count is shown here: a frozen
      number decays silently. Run the suite for a current figure;
